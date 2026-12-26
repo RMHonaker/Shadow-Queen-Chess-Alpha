@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SDSFN7W1PR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SDSFN7W1PR');
+</script>
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8136521447222089"
+     crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Shadow Queen Chess</title>
+<meta name="description" content="Contact the creator of Shadow Queen Chess with questions, bug reports or ideas.">
+<link rel="canonical" href="https://shadowqueenchess.com/contact.html">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+Symbols+2&display=swap');
+:root {
+  --surface: #1c2138; --surface2: #262d4b; --border: #3d4870;
+  --gold: #d8b45a; --gold2: #f0d080; --shadow-purple: #9b30d0; --shadow-light: #cc88ff;
+  --text: #F5F5F7; --text-secondary: #C7C9D1; --text-dim: #8890a8;
+  --light-sq: #f0d9b5; --dark-sq: #b58863;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Crimson Pro', Georgia, serif; background: #4a6741; color: var(--text);
+  min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 0 16px 40px;
+}
+body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+  background: radial-gradient(ellipse at 20% 15%, rgba(155,48,208,0.10) 0%, transparent 55%),
+              radial-gradient(ellipse at 80% 85%, rgba(216,180,90,0.08) 0%, transparent 55%); }
+a { color: var(--gold2); }
+.site-nav {
+  width: 100%; max-width: 860px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 18px 4px 14px; border-bottom: 1px solid rgba(216,180,90,0.25); margin-bottom: 26px;
+}
+.site-nav .brand { font-family: 'Cinzel', serif; font-weight: 900; letter-spacing: 0.12em; color: var(--gold2);
+  text-decoration: none; font-size: 17px; }
+.site-nav .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.site-nav .links a { font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-secondary); text-decoration: none; }
+.site-nav .links a:hover, .site-nav .links a.here { color: var(--gold2); }
+.site-nav .play { font-family: 'Cinzel', serif; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  color: #0d0f14; background: linear-gradient(135deg, var(--gold), var(--gold2)); border-radius: 6px; padding: 8px 14px; text-decoration: none; }
+main { width: 100%; max-width: 860px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 30px clamp(18px, 4vw, 40px) 34px; }
+h1 { font-family: 'Cinzel', serif; font-weight: 900; font-size: clamp(24px, 4.5vw, 36px); letter-spacing: 0.08em;
+  color: var(--gold2); margin-bottom: 8px; }
+.lede { font-size: 18px; font-style: italic; color: var(--text-secondary); line-height: 1.6; margin-bottom: 22px; }
+h2, .rules-section h3 { font-family: 'Cinzel', serif; font-size: 15px; font-weight: 700; color: var(--gold);
+  letter-spacing: 0.14em; text-transform: uppercase; margin: 28px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+p, li { font-size: 17px; line-height: 1.7; color: var(--text); }
+p + p { margin-top: 10px; }
+ul, ol { padding-left: 22px; margin-top: 8px; }
+li { margin-bottom: 6px; }
+.rules-section { margin-bottom: 6px; }
+.rules-highlight { color: var(--shadow-light); font-style: italic; }
+.note { font-size: 14px; color: var(--text-dim); font-style: italic; }
+.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 8px; }
+.toc a { font-size: 15px; }
+figure.diagram { margin: 18px auto 8px; max-width: 340px; text-align: center; }
+.dboard { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; aspect-ratio: 1; border: 3px solid #3a2a1a;
+  border-radius: 3px; box-shadow: 0 6px 18px rgba(0,0,0,0.35); position: relative; }
+.dsq { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 1;
+  font-family: 'Noto Sans Symbols 2', 'Segoe UI Symbol', sans-serif; font-size: clamp(22px, 7.5vw, 32px); line-height: 1; }
+.dsq.l { background: var(--light-sq); } .dsq.d { background: var(--dark-sq); }
+.dsq.from { box-shadow: inset 0 0 0 100px rgba(216,180,90,0.45); }
+.dsq.to   { box-shadow: inset 0 0 0 100px rgba(216,180,90,0.65); }
+.dsq.line { box-shadow: inset 0 0 0 100px rgba(204,136,255,0.35); }
+.dsq.no::after { content: '✕'; position: absolute; color: #c0392b; font-family: Arial, sans-serif; font-weight: 700; font-size: 28px; }
+.dsq .w { color: #fff; text-shadow: 0 0 1px #000, 0 0 1px #000, 0 1px 2px rgba(0,0,0,0.6); }
+.dsq .b { color: #111; }
+.dsq .sq-q { color: #fff; text-shadow: 0 0 6px var(--shadow-light), 0 0 2px #000; }
+.dsq .dot { position: absolute; top: 3px; right: 3px; width: 8px; height: 8px; border-radius: 50%; background: var(--shadow-purple);
+  box-shadow: 0 0 6px var(--shadow-light); }
+.dsq .cr, .dsq .cf { position: absolute; font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; opacity: 0.7; }
+.dsq .cr { left: 2px; top: 1px; } .dsq .cf { right: 2px; bottom: 0; }
+.dsq.l .cr, .dsq.l .cf { color: var(--dark-sq); } .dsq.d .cr, .dsq.d .cf { color: var(--light-sq); }
+figcaption { font-size: 15px; color: var(--text-secondary); line-height: 1.5; margin-top: 8px; }
+figcaption code, p code, li code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.92em; color: var(--gold2); }
+.cta { display: inline-block; margin-top: 18px; font-family: 'Cinzel', serif; font-size: 13px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #0d0f14; background: linear-gradient(135deg, var(--gold), var(--gold2)); border-radius: 7px;
+  padding: 12px 20px; text-decoration: none; }
+.contact-card { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; margin-top: 14px; }
+.contact-card .big { font-size: 20px; font-weight: 600; }
+.site-footer { width: 100%; max-width: 860px; text-align: center; margin-top: 26px; font-size: 14px; color: var(--text-dim); }
+.site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-bottom: 8px; }
+.site-footer a { color: var(--text-secondary); text-decoration: none; font-family: 'Cinzel', serif; font-size: 12px;
+  letter-spacing: 0.1em; text-transform: uppercase; }
+.site-footer a:hover { color: var(--gold2); }
+</style>
+</head>
+<body>
+<header class="site-nav">
+  <a class="brand" href="./">♛ Shadow Queen Chess</a>
+  <nav class="links"><a href="rules.html">Rules</a><a href="about.html">About</a><a href="contact.html" class="here">Contact</a></nav>
+  <a class="play" href="game.html">Play ▸</a>
+</header>
+<main>
+<h1>Contact</h1>
+<p class="lede">Questions, bug reports, ideas, or a game worth telling us about.</p>
+<div class="contact-card">
+  <p>The best way to reach us</p>
+  <p class="big"><a href="https://form.jotform.com/262535289660061" target="_blank" rel="noopener">Feedback form</a></p>
+  <p>Ideas, bug reports, or a game worth telling us about. It's also linked from the Feedback button on every page and on the game screen.</p>
+</div>
+<div class="contact-card">
+  <p>For anything else, email</p>
+  <p class="big"><a href="mailto:shadowqueenchess@gmail.com">shadowqueenchess@gmail.com</a></p>
+</div>
+<h2>Reporting a bug</h2>
+<p>Whether you use the form or email, it helps a lot to include:</p>
+<ul>
+  <li>What happened, and what you expected to happen.</li>
+  <li>Your device and browser (for example, iPad with Safari, or Windows with Chrome).</li>
+  <li>The game's moves, if you can. Tap <strong>Copy moves</strong> above the move log and paste them into your message.</li>
+  <li>A screenshot, if you have one.</li>
+</ul>
+<p class="note" style="margin-top:16px;">Shadow Queen Chess is made by Robert Honaker. See the <a href="privacy.html">Privacy Policy</a> for how messages and game data are handled.</p>
+</main>
+<footer class="site-footer">
+  <nav><a href="./">Home</a><a href="game.html">Play</a><a href="rules.html">Rules</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+  <div>© 2026 Robert Honaker · Shadow Queen Chess</div>
+</footer>
+</body>
+</html>
