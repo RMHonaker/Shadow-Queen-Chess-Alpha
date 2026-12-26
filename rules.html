@@ -44,6 +44,17 @@ a { color: var(--gold2); }
 .site-nav .links a { font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--text-secondary); text-decoration: none; }
 .site-nav .links a:hover, .site-nav .links a.here { color: var(--gold2); }
+.site-nav .links { align-items: center; }
+.nav-game { position: relative; }
+.nav-game summary { list-style: none; cursor: pointer; font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--text-secondary); user-select: none; }
+.nav-game summary::-webkit-details-marker { display: none; }
+.nav-game summary::after { content: ' ▾'; font-size: 10px; }
+.nav-game summary:hover, .nav-game[open] summary { color: var(--gold2); }
+.nav-menu { position: absolute; top: calc(100% + 10px); left: -12px; z-index: 3000; min-width: 180px; display: flex; flex-direction: column;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 6px; box-shadow: 0 10px 28px rgba(0,0,0,0.45); }
+.site-nav .nav-menu a { padding: 9px 12px; border-radius: 6px; color: var(--text); font-size: 12px; }
+.site-nav .nav-menu a:hover, .site-nav .nav-menu a.here { background: rgba(216,180,90,0.14); color: var(--gold2); }
 .site-nav .play { font-family: 'Cinzel', serif; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
   color: #0d0f14; background: linear-gradient(135deg, var(--gold), var(--gold2)); border-radius: 6px; padding: 8px 14px; text-decoration: none; }
 main { width: 100%; max-width: 860px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
@@ -97,7 +108,7 @@ figcaption code, p code, li code { font-family: ui-monospace, Menlo, Consolas, m
 <body>
 <header class="site-nav">
   <a class="brand" href="./">♛ Shadow Queen Chess</a>
-  <nav class="links"><a href="rules.html" class="here">Rules</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <nav class="links"><details class="nav-game"><summary>Game</summary><div class="nav-menu"><a href="game.html?tab=play" data-tab="play">Public Games</a><a href="game.html?tab=private" data-tab="private">Private Game</a><a href="game.html?tab=bot" data-tab="bot">Vs Bot</a><a href="game.html?tab=review" data-tab="review">Review</a></div></details><a href="rules.html" class="here">Rules</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
   <a class="play" href="game.html">Play ▸</a>
 </header>
 <main>
@@ -224,7 +235,13 @@ figcaption code, p code, li code { font-family: ui-monospace, Menlo, Consolas, m
 </main>
 <footer class="site-footer">
   <nav><a href="./">Home</a><a href="game.html">Play</a><a href="rules.html">Rules</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
-  <div>© 2026 Robert Honaker · Shadow Queen Chess</div>
+  <div>© 2026 Shadow Queen Chess · Patent Pending</div>
 </footer>
+<script>
+  // Game menu: close it when clicking anywhere else
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.nav-game[open]').forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); });
+  });
+</script>
 </body>
 </html>
